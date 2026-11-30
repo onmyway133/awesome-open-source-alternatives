@@ -34,8 +34,8 @@ Backends, hosting, databases and storage.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Supabase](https://github.com/supabase/supabase) · [website](https://supabase.com/) | ⭐ 115k | PostgreSQL-based backend with auth, storage, and realtime APIs | Firebase |
-| [Coolify](https://github.com/coollabsio/coolify) · [website](https://coolify.io) | ⭐ 66k | Self-hosted PaaS for deploying apps and databases | Vercel, Netlify, Heroku |
+| [Supabase](https://github.com/supabase/supabase) · [website](https://supabase.com/) | ⭐ 116k | PostgreSQL-based backend with auth, storage, and realtime APIs | Firebase |
+| [Coolify](https://github.com/coollabsio/coolify) · [website](https://coolify.io) | ⭐ 67k | Self-hosted PaaS for deploying apps and databases | Vercel, Netlify, Heroku |
 | [NocoDB](https://github.com/nocodb/nocodb) · [website](https://nocodb.com) | ⭐ 66k | Spreadsheet-like database interface with API generation | Airtable |
 | [Appwrite](https://github.com/appwrite/appwrite) · [website](https://appwrite.io/) | ⭐ 59k | Self-hosted backend with auth, database, storage, and functions | Firebase |
 | [Kong](https://github.com/Kong/kong) · [website](https://konghq.com/install/) | ⭐ 44k | Cloud-native API gateway and platform | AWS API Gateway |
@@ -56,7 +56,7 @@ Backends, hosting, databases and storage.
 | [NATS](https://github.com/nats-io/nats-server) · [website](https://nats.io) | ⭐ 21k | High-performance messaging system | Kafka, Pub/Sub |
 | [Decap CMS](https://github.com/decaporg/decap-cms) · [website](https://decapcms.org) | ⭐ 20k | Git-based CMS for static sites | Contentful |
 | [QuestDB](https://github.com/questdb/questdb) · [website](https://questdb.com) | ⭐ 18k | Fast SQL database for time-series | InfluxDB Cloud |
-| [Neo4j](https://github.com/neo4j/neo4j) · [website](http://neo4j.com) | ⭐ 17k | Graph database platform | Neo4j Aura |
+| [Neo4j](https://github.com/neo4j/neo4j) · [website](http://neo4j.com) | ⭐ 18k | Graph database platform | Neo4j Aura |
 | [Apache APISIX](https://github.com/apache/apisix) · [website](https://apisix.apache.org/blog/) | ⭐ 17k | Cloud-native API and AI gateway | Apigee |
 | [CapRover](https://github.com/caprover/caprover) · [website](https://CapRover.com) | ⭐ 15k | PaaS with automatic HTTPS and Docker | Heroku |
 | [Logto](https://github.com/logto-io/logto) · [website](https://logto.io) | ⭐ 15k | Auth infrastructure with sign-in experience | Auth0, Clerk |
@@ -89,8 +89,8 @@ Git hosting, CI, code quality and API tools.
 | [Bruno](https://github.com/usebruno/bruno) · [website](https://www.usebruno.com/) | ⭐ 49k | Offline API client with Git-friendly file storage | Postman |
 | [Gogs](https://github.com/gogs/gogs) · [website](https://gogs.io) | ⭐ 48k | Painless self-hosted Git service in Go | GitHub, GitLab |
 | [Payload](https://github.com/payloadcms/payload) · [website](https://payloadcms.com) | ⭐ 46k | Next.js headless CMS framework | Contentful |
-| [Appsmith](https://github.com/appsmithorg/appsmith) · [website](https://www.appsmith.com) | ⭐ 41k | Low-code platform for building internal tools | Retool |
 | [ToolJet](https://github.com/ToolJet/ToolJet) · [website](https://tooljet.com) | ⭐ 41k | Low-code platform with database and API connectors | Retool |
+| [Appsmith](https://github.com/appsmithorg/appsmith) · [website](https://www.appsmith.com) | ⭐ 41k | Low-code platform for building internal tools | Retool |
 | [Insomnia](https://github.com/Kong/insomnia) · [website](https://insomnia.rest) | ⭐ 40k | Cross-platform API client for REST, GraphQL, and gRPC | Postman |
 | [Directus](https://github.com/directus/directus) · [website](https://directus.com) | ⭐ 39k | Database-agnostic headless CMS with REST and GraphQL | Contentful |
 | [Refine](https://github.com/refinedev/refine) · [website](https://refine.dev) | ⭐ 36k | React framework for admin panels and dashboards | Retool |
@@ -103,9 +103,9 @@ Git hosting, CI, code quality and API tools.
 | [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) · [website](https://www.beekeeperstudio.io) | ⭐ 24k | Cross-platform SQL editor and database manager | DataGrip, DBeaver |
 | [ThingsBoard](https://github.com/thingsboard/thingsboard) · [website](https://thingsboard.io) | ⭐ 23k | IoT platform for device management | AWS IoT, Azure IoT |
 | [Windmill](https://github.com/windmill-labs/windmill) · [website](https://windmill.dev) | ⭐ 19k | Developer platform for scripts and workflows | Retool, Airplane |
-| [Verdaccio](https://github.com/verdaccio/verdaccio) · [website](https://www.verdaccio.org/) | ⭐ 18k | Lightweight private npm registry | npm Enterprise |
 | [Semgrep](https://github.com/semgrep/semgrep) · [website](https://semgrep.dev) | ⭐ 18k | Static analysis for finding bugs and vulnerabilities | SonarQube, Snyk |
-| [Coder](https://github.com/coder/coder) · [website](https://coder.com) | ⭐ 17k | Self-hosted cloud development environments | GitHub Codespaces |
+| [Verdaccio](https://github.com/verdaccio/verdaccio) · [website](https://www.verdaccio.org/) | ⭐ 18k | Lightweight private npm registry | npm Enterprise |
+| [Coder](https://github.com/coder/coder) · [website](https://coder.com) | ⭐ 18k | Self-hosted cloud development environments | GitHub Codespaces |
 | [TinaCMS](https://github.com/tinacms/tinacms) · [website](https://tina.io) | ⭐ 14k | Git-backed CMS with visual editing | Contentful |
 | [Gitpod](https://github.com/gitpod-io/gitpod) · [website](https://www.gitpod.io) | ⭐ 14k | On-demand cloud development environments | GitHub Codespaces |
 | [ILLA Builder](https://github.com/illacloud/illa-builder) | ⭐ 12k | Low-code platform for building apps | Retool |
@@ -130,20 +130,20 @@ Chat interfaces, local models and AI platforms.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [OpenCode](https://github.com/anomalyco/opencode) · [website](https://opencode.ai) | ⭐ 229k | AI coding agent for the terminal | Claude Code |
-| [Ollama](https://github.com/ollama/ollama) · [website](https://ollama.com) | ⭐ 188k | Run large language models locally with simple commands | ChatGPT, OpenAI API |
+| [OpenCode](https://github.com/anomalyco/opencode) · [website](https://opencode.ai) | ⭐ 230k | AI coding agent for the terminal | Claude Code |
+| [Ollama](https://github.com/ollama/ollama) · [website](https://ollama.com) | ⭐ 189k | Run large language models locally with simple commands | ChatGPT, OpenAI API |
 | [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 165k | Web interface for Stable Diffusion | Midjourney, DALL-E |
 | [Dify](https://github.com/langgenius/dify) · [website](https://dify.ai) | ⭐ 162k | Platform to build AI apps and agent workflows | OpenAI GPTs |
-| [Open WebUI](https://github.com/open-webui/open-webui) · [website](https://openwebui.com) | ⭐ 159k | Self-hosted AI interface with RAG support | ChatGPT |
+| [Open WebUI](https://github.com/open-webui/open-webui) · [website](https://openwebui.com) | ⭐ 160k | Self-hosted AI interface with RAG support | ChatGPT |
 | [Langflow](https://github.com/langflow-ai/langflow) · [website](http://www.langflow.org) | ⭐ 157k | Visual platform for building AI agents and workflows | LangChain SaaS |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [website](https://www.comfy.org/) | ⭐ 148k | Node-based interface for image and video generation | Midjourney |
-| [OpenHands](https://github.com/OpenHands/OpenHands) · [website](https://openhands.dev) | ⭐ 94k | AI software engineering agents | Devin |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [website](https://www.comfy.org/) | ⭐ 149k | Node-based interface for image and video generation | Midjourney |
+| [OpenHands](https://github.com/OpenHands/OpenHands) · [website](https://openhands.dev) | ⭐ 95k | AI software engineering agents | Devin |
 | [LobeChat](https://github.com/lobehub/lobehub) · [website](https://chat-preview.lobehub.com/) | ⭐ 86k | AI chat platform with multi-agent support | ChatGPT |
 | [Cline](https://github.com/cline/cline) · [website](https://cline.bot) | ⭐ 72k | Autonomous coding agent in your IDE | Cursor |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) · [website](https://anythingllm.com) | ⭐ 69k | All-in-one AI app to chat with your documents | ChatGPT |
 | [LocalAI](https://github.com/mudler/LocalAI) · [website](https://localai.io) | ⭐ 51k | Drop-in replacement for the OpenAI API, running locally | OpenAI API |
 | [Aider](https://github.com/Aider-AI/aider) · [website](https://aider.chat/) | ⭐ 50k | AI pair programming in your terminal | GitHub Copilot, Cursor |
-| [LibreChat](https://github.com/LibreChat-AI/LibreChat) · [website](https://librechat.ai/) | ⭐ 47k | Chat interface for many AI models with agents and tools | ChatGPT |
+| [LibreChat](https://github.com/LibreChat-AI/LibreChat) · [website](https://librechat.ai/) | ⭐ 48k | Chat interface for many AI models with agents and tools | ChatGPT |
 | [Jan](https://github.com/janhq/jan) · [website](https://jan.ai/) | ⭐ 46k | Run AI models offline on your computer | ChatGPT, LM Studio |
 | [Perplexica](https://github.com/ItzCrazyKns/Vane) | ⭐ 38k | AI-powered answer engine | Perplexity |
 | [Khoj](https://github.com/khoj-ai/khoj) · [website](https://khoj.dev) | ⭐ 38k | AI second brain to search and chat with your notes and the web | ChatGPT, Perplexity |
@@ -156,7 +156,7 @@ Chat interfaces, local models and AI platforms.
 | [Leon](https://github.com/leon-ai/leon) · [website](https://getleon.ai) | ⭐ 18k | Open source personal assistant | Siri, Alexa |
 | [Weaviate](https://github.com/weaviate/weaviate) · [website](https://weaviate.io/developers/weaviate/) | ⭐ 17k | Vector database for search and RAG | Pinecone |
 | [doccano](https://github.com/doccano/doccano) | ⭐ 11k | Text annotation tool for machine learning | Labelbox |
-| [ClearML](https://github.com/clearml/clearml) · [website](https://clear.ml/docs) | ⭐ 6.9k | MLOps suite for experiment tracking and automation | Weights & Biases |
+| [ClearML](https://github.com/clearml/clearml) · [website](https://clear.ml/docs) | ⭐ 7k | MLOps suite for experiment tracking and automation | Weights & Biases |
 
 ## Search & Data
 
@@ -177,7 +177,7 @@ Search engines, BI and data platforms.
 | [Cube](https://github.com/cube-js/cube) · [website](https://cube.dev) | ⭐ 21k | Semantic layer for BI and embedded analytics | Looker |
 | [Trino](https://github.com/trinodb/trino) · [website](https://trino.io) | ⭐ 14k | Distributed SQL query engine for big data | Snowflake, Databricks |
 | [Databend](https://github.com/databendlabs/databend) · [website](https://docs.databend.com) | ⭐ 9.5k | Cloud data warehouse for analytics and AI | Snowflake |
-| [Evidence](https://github.com/evidence-dev/evidence) · [website](https://evidence.dev) | ⭐ 7.1k | Business intelligence as code with SQL and Markdown | Tableau, Looker |
+| [Evidence](https://github.com/evidence-dev/evidence) · [website](https://evidence.dev) | ⭐ 7.2k | Business intelligence as code with SQL and Markdown | Tableau, Looker |
 | [Lightdash](https://github.com/lightdash/lightdash) · [website](https://lightdash.com) | ⭐ 6.3k | BI tool on top of your dbt project | Looker |
 
 ## Analytics & Monitoring
@@ -207,8 +207,8 @@ Web analytics, observability and uptime.
 | [OpenReplay](https://github.com/openreplay/openreplay) · [website](https://openreplay.com) | ⭐ 13k | Session replay and debugging platform | LogRocket, FullStory |
 | [Gatus](https://github.com/TwiN/gatus) · [website](https://gatus.io) | ⭐ 13k | Health dashboard and status page | Pingdom, Statuspage |
 | [Pyroscope](https://github.com/grafana/pyroscope) · [website](https://grafana.com/oss/pyroscope/) | ⭐ 12k | Continuous profiling platform | Datadog Profiler |
+| [Flagsmith](https://github.com/Flagsmith/flagsmith) · [website](https://www.flagsmith.com) | ⭐ 11k | Feature flags and remote config | LaunchDarkly |
 | [Healthchecks](https://github.com/healthchecks/healthchecks) · [website](https://healthchecks.io) | ⭐ 11k | Cron job monitoring | Cronitor, Dead Man's Snitch |
-| [Flagsmith](https://github.com/Flagsmith/flagsmith) · [website](https://www.flagsmith.com) | ⭐ 9.4k | Feature flags and remote config | LaunchDarkly |
 | [Highlight](https://github.com/highlight/highlight) · [website](https://app.highlight.io) | ⭐ 9.4k | Full-stack monitoring with session replay, errors and logs | Datadog, LogRocket |
 | [openstatus](https://github.com/openstatusHQ/openstatus) · [website](https://openstatus.dev) | ⭐ 9.3k | Status page and uptime monitoring | Statuspage, Better Stack |
 | [Graylog](https://github.com/Graylog2/graylog2-server) · [website](https://www.graylog.org) | ⭐ 8.2k | Log management and analysis | Splunk |
@@ -227,10 +227,10 @@ Chat, video calls, email and collaboration.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Cal.com](https://github.com/calcom/cal.diy) · [website](https://cal.com/) | ⭐ 50k | Scheduling infrastructure with calendar integrations | Calendly |
+| [Cal.com](https://github.com/calcom/cal.diy) · [website](https://cal.com/) | ⭐ 51k | Scheduling infrastructure with calendar integrations | Calendly |
 | [Discourse](https://github.com/discourse/discourse) · [website](https://www.discourse.org/) | ⭐ 48k | Community discussion platform | Traditional forums |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) · [website](https://rocket.chat/) | ⭐ 47k | Team communication and messaging platform | Slack |
-| [Chatwoot](https://github.com/chatwoot/chatwoot) · [website](https://www.chatwoot.com/help-center) | ⭐ 40k | Omnichannel customer support platform | Intercom, Zendesk |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) · [website](https://www.chatwoot.com/help-center) | ⭐ 41k | Omnichannel customer support platform | Intercom, Zendesk |
 | [Novu](https://github.com/novuhq/novu) · [website](https://go.novu.co/github) | ⭐ 40k | Notification infrastructure for developers | Twilio, SendGrid |
 | [Mattermost](https://github.com/mattermost/mattermost) · [website](https://mattermost.com) | ⭐ 40k | Enterprise team collaboration platform | Slack |
 | [ntfy](https://github.com/binwiederhier/ntfy) · [website](https://ntfy.sh) | ⭐ 36k | Simple HTTP-based push notifications | Pushover, Firebase FCM |
@@ -242,8 +242,8 @@ Chat, video calls, email and collaboration.
 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) · [website](https://simplex.chat) | ⭐ 20k | Private messenger with no user identifiers | WhatsApp, Telegram |
 | [Community Skeleton](https://github.com/uvdesk/community-skeleton) · [website](https://www.uvdesk.com) | ⭐ 20k | Helpdesk ticketing system | Zendesk, Freshdesk |
 | [Mailspring](https://github.com/Foundry376/Mailspring) · [website](https://getmailspring.com/) | ⭐ 18k | Fast email client with unified inbox | Spark, Airmail |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) · [website](https://stalw.art) | ⭐ 17k | All-in-one mail and collaboration server | Microsoft Exchange, Google Workspace |
 | [Flarum](https://github.com/flarum/flarum) · [website](https://flarum.org) | ⭐ 16k | Simple forum software for communities | Circle, vBulletin |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) · [website](https://stalw.art) | ⭐ 16k | All-in-one mail and collaboration server | Microsoft Exchange, Google Workspace |
 | [Gotify](https://github.com/gotify/server) · [website](https://gotify.net) | ⭐ 16k | Self-hosted server to send and receive push notifications | Pushover, Pushbullet |
 | [NodeBB](https://github.com/NodeBB/NodeBB) · [website](https://nodebb.org) | ⭐ 15k | Modern forum software on Node.js | Circle, vBulletin |
 | [mailcow](https://github.com/mailcow/mailcow-dockerized) · [website](https://mailcow.email) | ⭐ 14k | Mail server suite with webmail, calendar and contacts | Google Workspace, Microsoft Exchange |
@@ -255,7 +255,7 @@ Chat, video calls, email and collaboration.
 | [Janus](https://github.com/meetecho/janus-gateway) · [website](https://janus.conf.meetecho.com) | ⭐ 9.2k | General-purpose WebRTC server | Twilio Video |
 | [HumHub](https://github.com/humhub/humhub) · [website](https://www.humhub.com) | ⭐ 6.8k | Enterprise social network for teams and communities | Workplace from Meta, Viva Engage |
 | [Spacebar](https://github.com/spacebarchat/spacebarchat) · [website](https://spacebar.chat) | ⭐ 6.7k | Self-hostable, Discord-compatible chat platform | Discord |
-| [Zammad](https://github.com/zammad/zammad) · [website](https://zammad.org) | ⭐ 6.1k | Helpdesk and customer support | Zendesk |
+| [Zammad](https://github.com/zammad/zammad) · [website](https://zammad.org) | ⭐ 6.2k | Helpdesk and customer support | Zendesk |
 | [Remark42](https://github.com/umputun/remark42) · [website](https://remark42.com) | ⭐ 5.7k | Self-hosted comment engine | Disqus |
 | [Rallly](https://github.com/lukevella/rallly) · [website](https://rallly.co) | ⭐ 5.4k | Meeting poll and scheduling tool | Doodle |
 | [Isso](https://github.com/isso-comments/isso) · [website](https://isso-comments.de) | ⭐ 5.3k | Lightweight commenting server | Disqus |
@@ -266,7 +266,7 @@ Chat, video calls, email and collaboration.
 | [Chaskiq](https://github.com/chaskiq/chaskiq) · [website](https://chaskiq.io) | ⭐ 3.6k | Messaging platform for marketing and support | Intercom |
 | [Spacebar](https://github.com/spacebarchat/server) · [website](https://spacebar.chat) | ⭐ 2.2k | Self-hostable, Discord-compatible chat platform | Discord |
 | [SOGo](https://github.com/Alinto/sogo) · [website](http://sogo.nu/) | ⭐ 2.2k | Groupware with calendar and contacts | Google Calendar, Microsoft Exchange |
-| [OpenVidu](https://github.com/OpenVidu/openvidu) · [website](https://openvidu.io) | ⭐ 2.1k | Self-hosted realtime video and audio for your apps | Twilio Video, Vonage Video |
+| [OpenVidu](https://github.com/OpenVidu/openvidu) · [website](https://openvidu.io) | ⭐ 2.2k | Self-hosted realtime video and audio for your apps | Twilio Video, Vonage Video |
 | [Element Call](https://github.com/element-hq/element-call) · [website](https://call.element.io) | ⭐ 1k | Group video calls powered by Matrix | Zoom, Google Meet |
 
 ## Productivity & Notes
@@ -275,10 +275,10 @@ Notes, tasks, project management and scheduling.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) · [website](https://appflowy.com) | ⭐ 79k | AI workspace with kanban, docs, and databases | Notion |
-| [Affine](https://github.com/toeverything/AFFiNE) · [website](https://affine.pro/) | ⭐ 78k | Knowledge base with docs, whiteboards, and databases | Notion, Miro |
+| [Affine](https://github.com/toeverything/AFFiNE) · [website](https://affine.pro/) | ⭐ 81k | Knowledge base with docs, whiteboards, and databases | Notion, Miro |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) · [website](https://appflowy.com) | ⭐ 80k | AI workspace with kanban, docs, and databases | Notion |
 | [Memos](https://github.com/usememos/memos) · [website](https://usememos.com) | ⭐ 65k | Lightweight self-hosted notes and memos | Google Keep, Apple Notes |
-| [Plane](https://github.com/makeplane/plane) · [website](http://plane.so) | ⭐ 63k | Issue tracking with cycles and modules | Jira, Linear, Asana |
+| [Plane](https://github.com/makeplane/plane) · [website](http://plane.so) | ⭐ 64k | Issue tracking with cycles and modules | Jira, Linear, Asana |
 | [Joplin](https://github.com/laurent22/joplin) · [website](https://joplinapp.org) | ⭐ 57k | Note-taking app with sync and encryption | Evernote, OneNote |
 | [SiYuan](https://github.com/siyuan-note/siyuan) · [website](https://b3log.org/siyuan) | ⭐ 47k | Local-first personal knowledge management | Notion, Obsidian |
 | [Logseq](https://github.com/logseq/logseq) · [website](https://logseq.com) | ⭐ 46k | Privacy-first knowledge management platform | Roam Research, Notion |
@@ -304,14 +304,14 @@ Notes, tasks, project management and scheduling.
 | [Planka](https://github.com/plankanban/planka) · [website](https://planka.app) | ⭐ 13k | Elegant kanban board for projects | Trello |
 | [Leantime](https://github.com/Leantime/leantime) · [website](https://leantime.io) | ⭐ 12k | Strategic project management for teams | Monday, Asana |
 | [Kanboard](https://github.com/kanboard/kanboard) · [website](https://kanboard.org) | ⭐ 10k | Minimalist Kanban project management | Trello |
-| [solidtime](https://github.com/solidtime-io/solidtime) · [website](https://www.solidtime.io) | ⭐ 9.1k | Modern time tracking for freelancers and teams | Toggl Track, Clockify |
-| [Anytype](https://github.com/anyproto/anytype-ts) · [website](https://anytype.io) | ⭐ 9.1k | Local-first, encrypted workspace for notes and databases | Notion |
+| [Anytype](https://github.com/anyproto/anytype-ts) · [website](https://anytype.io) | ⭐ 9.2k | Local-first, encrypted workspace for notes and databases | Notion |
+| [solidtime](https://github.com/solidtime-io/solidtime) · [website](https://www.solidtime.io) | ⭐ 9.2k | Modern time tracking for freelancers and teams | Toggl Track, Clockify |
 | [Dendron](https://github.com/dendronhq/dendron) · [website](https://wiki.dendron.so) | ⭐ 7.5k | Personal knowledge management in VS Code | Roam Research |
 | [Standard Notes](https://github.com/standardnotes/app) · [website](https://standardnotes.com) | ⭐ 6.7k | Encrypted notes app with longevity focus | Evernote, Apple Notes |
 | [Vikunja](https://github.com/go-vikunja/vikunja) · [website](https://vikunja.io) | ⭐ 6.2k | Self-hosted task manager with lists, kanban and Gantt | Todoist, Trello |
 | [Kimai](https://github.com/kimai/kimai) · [website](https://www.kimai.org) | ⭐ 5.2k | Time tracking for freelancers and companies | Harvest, Toggl Track |
 | [Fider](https://github.com/getfider/fider) · [website](https://fider.io) | ⭐ 4.6k | Feature voting and feedback collection | Canny, UserVoice |
-| [Freeplane](https://github.com/freeplane/freeplane) · [website](https://www.freeplane.org) | ⭐ 4.5k | Mind mapping and knowledge management | MindMeister, XMind |
+| [Freeplane](https://github.com/freeplane/freeplane) · [website](https://www.freeplane.org) | ⭐ 4.6k | Mind mapping and knowledge management | MindMeister, XMind |
 
 ## Files & Media
 
@@ -319,18 +319,18 @@ File storage, sync, photos and streaming.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Rustdesk](https://github.com/rustdesk/rustdesk) · [website](https://rustdesk.com) | ⭐ 131k | Remote desktop with self-hosted server option | TeamViewer, AnyDesk |
-| [Immich](https://github.com/immich-app/immich) · [website](https://immich.app) | ⭐ 120k | Self-hosted photo and video backup with AI features | Google Photos |
-| [LocalSend](https://github.com/localsend/localsend) · [website](https://localsend.org) | ⭐ 101k | Share files to nearby devices without the internet | AirDrop |
-| [OpenCut](https://github.com/OpenCut-app/OpenCut) · [website](https://opencut.app) | ⭐ 99k | Video editor for web, desktop and mobile | CapCut |
+| [Rustdesk](https://github.com/rustdesk/rustdesk) · [website](https://rustdesk.com) | ⭐ 132k | Remote desktop with self-hosted server option | TeamViewer, AnyDesk |
+| [Immich](https://github.com/immich-app/immich) · [website](https://immich.app) | ⭐ 121k | Self-hosted photo and video backup with AI features | Google Photos |
+| [LocalSend](https://github.com/localsend/localsend) · [website](https://localsend.org) | ⭐ 102k | Share files to nearby devices without the internet | AirDrop |
+| [OpenCut](https://github.com/OpenCut-app/OpenCut) · [website](https://opencut.app) | ⭐ 100k | Video editor for web, desktop and mobile | CapCut |
 | [Syncthing](https://github.com/syncthing/syncthing) · [website](https://syncthing.net/) | ⭐ 91k | Continuous file synchronization | Dropbox, Resilio Sync |
 | [OBS Studio](https://github.com/obsproject/obs-studio) · [website](https://obsproject.com) | ⭐ 80k | Live streaming and screen recording | Streamlabs, Wirecast |
 | [Jellyfin](https://github.com/jellyfin/jellyfin) · [website](https://jellyfin.org/) | ⭐ 60k | Open Source Alternative to Plex, Netflix | Netflix, Media |
 | [PhotoPrism](https://github.com/photoprism/photoprism) · [website](https://www.photoprism.app) | ⭐ 40k | AI-powered photos app with browsing and sharing | Google Photos |
 | [Spacedrive](https://github.com/spacedriveapp/spacedrive) · [website](https://spacedrive.com) | ⭐ 40k | Cross-platform file manager powered by a virtual distributed filesystem | Finder, File Explorer |
 | [Nextcloud](https://github.com/nextcloud/server) · [website](https://nextcloud.com) | ⭐ 38k | Self-hosted cloud storage with collaboration | Dropbox, Google Drive |
-| [restic](https://github.com/restic/restic) · [website](https://restic.net) | ⭐ 37k | Fast and secure backup program | Backblaze, Acronis |
-| [Ente](https://github.com/ente/ente) · [website](https://ente.com) | ⭐ 30k | End-to-end encrypted photo storage and authenticator | Google Photos, iCloud Photos |
+| [restic](https://github.com/restic/restic) · [website](https://restic.net) | ⭐ 38k | Fast and secure backup program | Backblaze, Acronis |
+| [Ente](https://github.com/ente/ente) · [website](https://ente.com) | ⭐ 31k | End-to-end encrypted photo storage and authenticator | Google Photos, iCloud Photos |
 | [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) · [website](https://archivebox.io) | ⭐ 29k | Self-hosted web archiving tool | Wayback Machine |
 | [Invidious](https://github.com/iv-org/invidious) · [website](https://invidious.io) | ⭐ 26k | Privacy-friendly YouTube front end | YouTube |
 | [Cap](https://github.com/CapSoftware/Cap) · [website](https://cap.so) | ⭐ 26k | Screen recording and sharing | Loom |
@@ -339,15 +339,15 @@ File storage, sync, photos and streaming.
 | [Audacity](https://github.com/audacity/audacity) · [website](https://www.audacityteam.org/manual/getting-started/) | ⭐ 19k | Multi-track audio editor and recorder | Adobe Audition |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) · [website](https://freshrss.org) | ⭐ 17k | Self-hosted RSS feed aggregator | Feedly, Inoreader |
 | [Shotcut](https://github.com/mltframework/shotcut) · [website](https://www.shotcut.org) | ⭐ 16k | Cross-platform video editor | Adobe Premiere Pro, Final Cut Pro |
-| [Seafile](https://github.com/haiwen/seafile) · [website](http://seafile.com/) | ⭐ 15k | File sync and share with encryption | Dropbox |
-| [MuseScore](https://github.com/musescore/MuseScore) · [website](https://musescore.org) | ⭐ 15k | Music notation and composition | Sibelius, Finale |
+| [MuseScore](https://github.com/musescore/MuseScore) · [website](https://musescore.org) | ⭐ 16k | Music notation and composition | Sibelius, Finale |
+| [Seafile](https://github.com/haiwen/seafile) · [website](http://seafile.com/) | ⭐ 16k | File sync and share with encryption | Dropbox |
 | [Duplicati](https://github.com/duplicati/duplicati) | ⭐ 15k | Encrypted backups to cloud storage | Backblaze, Carbonite |
 | [Audiobookshelf](https://github.com/advplyr/audiobookshelf) · [website](https://audiobookshelf.org) | ⭐ 15k | Self-hosted audiobook and podcast server | Audible |
 | [Filestash](https://github.com/mickael-kerjean/filestash) · [website](https://www.filestash.app/) | ⭐ 15k | Web file manager for FTP, S3, SFTP and more | Dropbox, Google Drive |
 | [Kopia](https://github.com/kopia/kopia) · [website](https://kopia.io) | ⭐ 15k | Fast, encrypted backups with deduplication | Backblaze, Arq |
 | [LMMS](https://github.com/LMMS/lmms) · [website](https://lmms.io) | ⭐ 11k | Music production with a beat editor and synths | FL Studio |
 | [Miniflux](https://github.com/miniflux/v2) · [website](https://miniflux.app) | ⭐ 10k | Minimalist RSS reader | Feedly |
-| [ownCloud](https://github.com/owncloud/core) · [website](https://owncloud.com) | ⭐ 8.8k | File sync and share server | Dropbox, Google Drive |
+| [ownCloud](https://github.com/owncloud/core) · [website](https://owncloud.com) | ⭐ 8.9k | File sync and share server | Dropbox, Google Drive |
 | [MeshCentral](https://github.com/Ylianst/MeshCentral) · [website](https://meshcentral.com) | ⭐ 7.8k | Remote device management platform | TeamViewer |
 | [Ardour](https://github.com/Ardour/ardour) · [website](http://ardour.org) | ⭐ 5.5k | Digital audio workstation for recording and mixing | Pro Tools, Logic Pro |
 
@@ -357,9 +357,9 @@ Newsletters, social media, link management and comments.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Postiz](https://github.com/gitroomhq/postiz-app) · [website](https://postiz.com) | ⭐ 42k | AI social media scheduling tool | Buffer, Hypefury |
+| [Postiz](https://github.com/gitroomhq/postiz-app) · [website](https://postiz.com) | ⭐ 43k | AI social media scheduling tool | Buffer, Hypefury |
 | [Dub](https://github.com/dubinc/dub.link) · [website](https://dub.co/) | ⭐ 25k | Link shortening and conversion tracking | Bitly, Short.io |
-| [listmonk](https://github.com/knadh/listmonk) · [website](https://listmonk.app) | ⭐ 24k | High-performance mailing list and newsletter manager | Mailchimp, ConvertKit |
+| [listmonk](https://github.com/knadh/listmonk) · [website](https://listmonk.app) | ⭐ 25k | High-performance mailing list and newsletter manager | Mailchimp, ConvertKit |
 | [Postal](https://github.com/postalserver/postal) · [website](https://postalserver.io) | ⭐ 17k | Mail delivery platform for transactional emails | SendGrid, Mailgun, Postmark |
 | [Lemmy](https://github.com/LemmyNet/lemmy) · [website](https://join-lemmy.org) | ⭐ 15k | Federated link aggregator and discussion forum | Reddit |
 | [YOURLS](https://github.com/YOURLS/YOURLS) · [website](https://yourls.org) | ⭐ 12k | Self-hosted URL shortener | Bitly, TinyURL |
@@ -377,12 +377,12 @@ Stores, CRM, ERP, invoicing and signatures.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Twenty](https://github.com/twentyhq/twenty) · [website](https://twenty.com) | ⭐ 61k | Modern open-source CRM | Salesforce, HubSpot |
+| [Twenty](https://github.com/twentyhq/twenty) · [website](https://twenty.com) | ⭐ 62k | Modern open-source CRM | Salesforce, HubSpot |
 | [Odoo](https://github.com/odoo/odoo) · [website](https://www.odoo.com) | ⭐ 56k | Suite of business apps for CRM, sales, and accounting | Salesforce, SAP |
 | [Ghost](https://github.com/TryGhost/Ghost) · [website](https://ghost.org) | ⭐ 56k | Headless publishing platform for blogs and newsletters | Medium, Substack |
 | [ERPNext](https://github.com/frappe/erpnext) · [website](https://frappe.io/erpnext) | ⭐ 42k | Full-featured ERP for manufacturing and distribution | SAP, Oracle NetSuite |
-| [Medusa](https://github.com/medusajs/medusa) · [website](https://medusajs.com/) | ⭐ 37k | Headless commerce platform with modular architecture | Shopify |
-| [Actual Budget](https://github.com/actualbudget/actual) · [website](https://actualbudget.org) | ⭐ 30k | Local-first personal budgeting app | YNAB |
+| [Medusa](https://github.com/medusajs/medusa) · [website](https://medusajs.com/) | ⭐ 38k | Headless commerce platform with modular architecture | Shopify |
+| [Actual Budget](https://github.com/actualbudget/actual) · [website](https://actualbudget.org) | ⭐ 31k | Local-first personal budgeting app | YNAB |
 | [Bagisto](https://github.com/bagisto/bagisto) · [website](https://bagisto.com) | ⭐ 28k | eCommerce and multi-vendor marketplace on Laravel | Shopify, Magento Commerce |
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) · [website](https://firefly-iii.org/) | ⭐ 25k | Personal finance manager | YNAB, Mint |
 | [Salor](https://github.com/saleor/saleor) · [website](https://saleor.io/) | ⭐ 24k | GraphQL-based headless e-commerce | Shopify |
@@ -397,7 +397,7 @@ Stores, CRM, ERP, invoicing and signatures.
 | [Vendure](https://github.com/vendurehq/vendure) · [website](https://www.vendure.io) | ⭐ 8.6k | Headless commerce platform on TypeScript and NestJS | Shopify Plus, commercetools |
 | [Sylius](https://github.com/Sylius/Sylius) · [website](https://sylius.com) | ⭐ 8.6k | Headless eCommerce platform on Symfony | Shopify Plus, commercetools |
 | [Dolibarr](https://github.com/Dolibarr/dolibarr) · [website](https://www.dolibarr.org) | ⭐ 7.9k | ERP and CRM for small and medium businesses | NetSuite, QuickBooks |
-| [OpenSign](https://github.com/OpenSignLabs/OpenSign) · [website](https://www.opensignlabs.com) | ⭐ 7.3k | Free e-signature solution | DocuSign |
+| [OpenSign](https://github.com/OpenSignLabs/OpenSign) · [website](https://www.opensignlabs.com) | ⭐ 7.4k | Free e-signature solution | DocuSign |
 | [RudderStack](https://github.com/rudderlabs/rudder-server) · [website](https://www.rudderstack.com/) | ⭐ 4.5k | Customer data platform | Segment |
 | [erxes](https://github.com/erxes/erxes) · [website](https://erxes.io) | ⭐ 4.1k | Experience operating system for CRM | HubSpot |
 | [btw](https://github.com/btw-so/btw) · [website](https://btw.so) | ⭐ 1.3k | Personal website and blog builder | Medium |
@@ -408,16 +408,16 @@ Design, whiteboards and diagramming.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Excalidraw](https://github.com/excalidraw/excalidraw) · [website](https://excalidraw.com) | ⭐ 136k | Virtual whiteboard for sketching hand-drawn diagrams | Miro, FigJam |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) · [website](https://excalidraw.com) | ⭐ 137k | Virtual whiteboard for sketching hand-drawn diagrams | Miro, FigJam |
 | [Penpot](https://github.com/penpot/penpot) · [website](https://penpot.app/) | ⭐ 63k | Design and code collaboration platform | Figma |
 | [tldraw](https://github.com/tldraw/tldraw) · [website](https://tldraw.dev) | ⭐ 52k | Collaborative digital whiteboard | Miro, FigJam |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) · [website](https://www.freecad.org) | ⭐ 36k | Parametric 3D modeler for engineering | SolidWorks, Fusion 360 |
-| [Blender](https://github.com/blender/blender) · [website](https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror) | ⭐ 22k | 3D creation suite for modeling, animation and rendering | Maya, Cinema 4D, 3ds Max |
+| [Blender](https://github.com/blender/blender) · [website](https://developer.blender.org/docs/handbook/contributing/using_git/#github-mirror) | ⭐ 23k | 3D creation suite for modeling, animation and rendering | Maya, Cinema 4D, 3ds Max |
 | [darktable](https://github.com/darktable-org/darktable) · [website](https://www.darktable.org) | ⭐ 14k | Photography workflow and raw developer | Adobe Lightroom |
 | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) · [website](https://www.pixelorama.org/) | ⭐ 11k | 2D sprite editor for pixel art | Aseprite |
 | [Krita](https://github.com/KDE/krita) · [website](https://invent.kde.org/graphics/krita) | ⭐ 11k | Digital painting and illustration | Photoshop, Procreate |
 | [Open Pencil](https://github.com/open-pencil/open-pencil) · [website](https://openpencil.dev) | ⭐ 10k | AI-native design editor with .fig file support | Figma |
-| [draw.io](https://github.com/jgraph/drawio) · [website](https://www.drawio.com) | ⭐ 9.6k | Diagramming app for flowcharts, UML and network diagrams | Lucidchart, Microsoft Visio |
+| [draw.io](https://github.com/jgraph/drawio) · [website](https://www.drawio.com) | ⭐ 9.7k | Diagramming app for flowcharts, UML and network diagrams | Lucidchart, Microsoft Visio |
 | [OpenToonz](https://github.com/opentoonz/opentoonz) · [website](https://opentoonz.github.io/) | ⭐ 8.4k | 2D animation production software | Toon Boom |
 | [LibreCAD](https://github.com/LibreCAD/LibreCAD) · [website](http://librecad.org/) | ⭐ 6.6k | 2D CAD that reads and writes DXF and DWG | AutoCAD |
 | [GIMP](https://github.com/GNOME/gimp) · [website](https://gitlab.gnome.org/GNOME/gimp) | ⭐ 6.6k | Image manipulation program | Adobe Photoshop |
@@ -426,7 +426,7 @@ Design, whiteboards and diagramming.
 | [Inkscape](https://github.com/inkscape/inkscape) · [website](http://www.inkscape.org/) | ⭐ 4.2k | Vector graphics editor | Adobe Illustrator |
 | [Flowchart Fun](https://github.com/tone-row/flowchart-fun) · [website](https://flowchart.fun/) | ⭐ 3.4k | Text-to-flowchart diagram generator | Lucidchart |
 | [KiCad](https://github.com/KiCad/kicad-source-mirror) · [website](https://gitlab.com/kicad/code/kicad) | ⭐ 3.2k | Electronics design suite for schematics and PCBs | Altium Designer, Eagle |
-| [Silex](https://github.com/silexlabs/Silex) · [website](https://www.silex.me) | ⭐ 3k | Visual website builder for static sites | Webflow |
+| [Silex](https://github.com/silexlabs/Silex) · [website](https://www.silex.me) | ⭐ 3.1k | Visual website builder for static sites | Webflow |
 | [Quant-UX](https://github.com/KlausSchaefers/quant-ux) | ⭐ 2.8k | Prototype, test and learn from user tests | Maze, InVision |
 
 ## Security & Privacy
@@ -435,7 +435,7 @@ Passwords, auth, VPN and privacy.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 71k | Lightweight Bitwarden server implementation | 1Password, LastPass |
+| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 72k | Lightweight Bitwarden server implementation | 1Password, LastPass |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) · [website](https://pi-hole.net) | ⭐ 62k | Network-wide ad blocking DNS | NextDNS |
 | [Mastodon](https://github.com/mastodon/mastodon) · [website](https://joinmastodon.org) | ⭐ 51k | Decentralized social network using ActivityPub | Twitter/X |
 | [Headscale](https://github.com/juanfont/headscale) | ⭐ 46k | Self-hosted Tailscale control server | Tailscale |
@@ -445,7 +445,7 @@ Passwords, auth, VPN and privacy.
 | [NetBird](https://github.com/netbirdio/netbird) · [website](https://netbird.io) | ⭐ 31k | WireGuard-based network that connects people, machines and agents | Tailscale, Zscaler |
 | [Infisical](https://github.com/Infisical/infisical) · [website](https://infisical.com) | ⭐ 31k | Secret management platform for teams | HashiCorp Vault, Doppler |
 | [KeePassXC](https://github.com/keepassxreboot/keepassxc) · [website](https://keepassxc.org/) | ⭐ 30k | Cross-platform password manager | 1Password, LastPass |
-| [authentik](https://github.com/goauthentik/authentik) · [website](https://goauthentik.io) | ⭐ 26k | Identity provider with SSO | Okta, Auth0 |
+| [authentik](https://github.com/goauthentik/authentik) · [website](https://goauthentik.io) | ⭐ 27k | Identity provider with SSO | Okta, Auth0 |
 | [Wazuh](https://github.com/wazuh/wazuh) · [website](https://wazuh.com/) | ⭐ 18k | Security platform for threat detection and response | Splunk, CrowdStrike |
 | [CrowdSec](https://github.com/crowdsecurity/crowdsec) · [website](https://docs.crowdsec.net) | ⭐ 16k | Collaborative intrusion prevention and WAF | Cloudflare WAF |
 | [ZITADEL](https://github.com/zitadel/zitadel) · [website](https://zitadel.com) | ⭐ 16k | Identity and access management | Auth0, Okta |
@@ -457,7 +457,7 @@ Passwords, auth, VPN and privacy.
 | [Firezone](https://github.com/firezone/firezone) · [website](https://www.firezone.dev) | ⭐ 9.2k | Zero-trust remote access built on WireGuard | Tailscale, Cisco AnyConnect |
 | [Hanko](https://github.com/teamhanko/hanko) · [website](https://www.hanko.io) | ⭐ 9.1k | Passkey-first authentication | Auth0, Clerk |
 | [Pixelfed](https://github.com/pixelfed/pixelfed) · [website](https://pixelfed.org) | ⭐ 7.2k | Decentralized photo sharing platform | Instagram |
-| [Passbolt](https://github.com/passbolt/passbolt_api) · [website](https://passbolt.com) | ⭐ 6.2k | Password manager for teams | 1Password, LastPass |
+| [Passbolt](https://github.com/passbolt/passbolt_api) · [website](https://passbolt.com) | ⭐ 6.3k | Password manager for teams | 1Password, LastPass |
 | [Padloc](https://github.com/padloc/padloc) · [website](https://padloc.app) | ⭐ 2.9k | Password manager for individuals and teams | 1Password, LastPass |
 | [Ory Polis](https://github.com/ory/polis) · [website](https://www.ory.com/?utm_source=github&utm_medium=banner&utm_campaign=polis) | ⭐ 2.3k | Enterprise SSO with SAML and OIDC | WorkOS |
 
@@ -467,7 +467,7 @@ Wikis, documentation, PDFs, office and forms.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) · [website](https://stirling.com) | ⭐ 97k | Self-hosted PDF manipulation tool | Adobe Acrobat, SmallPDF |
+| [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) · [website](https://stirling.com) | ⭐ 98k | Self-hosted PDF manipulation tool | Adobe Acrobat, SmallPDF |
 | [Docusaurus](https://github.com/meta/docusaurus) · [website](https://docusaurus.io/) | ⭐ 67k | Build optimized documentation websites | GitBook, ReadMe |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) · [website](http://docs.paperless-ngx.com/) | ⭐ 49k | Document management system with OCR | DocuWare |
 | [Univer](https://github.com/dream-num/univer) · [website](https://docs.univer.ai) | ⭐ 32k | Collaborative spreadsheets and docs framework | Google Sheets, Google Docs |
@@ -482,7 +482,7 @@ Wikis, documentation, PDFs, office and forms.
 | [CryptPad](https://github.com/cryptpad/cryptpad) · [website](https://cryptpad.org) | ⭐ 8.1k | End-to-end encrypted collaborative editing | Google Docs |
 | [HedgeDoc](https://github.com/hedgedoc/hedgedoc) · [website](https://hedgedoc.org) | ⭐ 7.5k | Collaborative markdown notes | HackMD, Notion |
 | [ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer) · [website](https://www.onlyoffice.com/see-it-in-action) | ⭐ 7.2k | Online document editing suite | Google Docs, Microsoft 365 |
-| [DokuWiki](https://github.com/dokuwiki/dokuwiki) · [website](http://www.dokuwiki.org) | ⭐ 4.7k | Simple wiki that stores data in plain files | Confluence |
+| [DokuWiki](https://github.com/dokuwiki/dokuwiki) · [website](http://www.dokuwiki.org) | ⭐ 4.8k | Simple wiki that stores data in plain files | Confluence |
 | [LibreOffice](https://github.com/LibreOffice/core) · [website](https://www.libreoffice.org/) | ⭐ 4.7k | Office suite with documents, spreadsheets and presentations | Microsoft Office |
 | [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) · [website](https://www.limesurvey.org) | ⭐ 3.8k | Online survey platform | SurveyMonkey, Typeform |
 | [Collabora Online](https://github.com/CollaboraOnline/online) · [website](https://collaboraonline.com) | ⭐ 3.4k | LibreOffice-based collaborative editing | Google Docs, Microsoft 365 |
@@ -494,7 +494,7 @@ Workflow automation, browser automation and scraping.
 
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
-| [n8n](https://github.com/n8n-io/n8n) · [website](https://n8n.io/) | ⭐ 212k | Workflow automation with visual builder | Zapier, Make |
+| [n8n](https://github.com/n8n-io/n8n) · [website](https://n8n.io/) | ⭐ 213k | Workflow automation with visual builder | Zapier, Make |
 | [Puppeteer](https://github.com/puppeteer/puppeteer) · [website](https://pptr.dev) | ⭐ 96k | Headless Chrome automation library | Selenium |
 | [Scrapy](https://github.com/scrapy/scrapy) · [website](https://scrapy.org) | ⭐ 66k | Fast web crawling framework | Apify |
 | [Huginn](https://github.com/huginn/huginn) | ⭐ 51k | Automation agents that monitor and act on your behalf | IFTTT, Zapier |
@@ -525,13 +525,13 @@ Translation, resumes and everything else.
 | Project | Stars | Description | Alternative to |
 |---------|------:|-------------|----------------|
 | [Godot](https://github.com/godotengine/godot) · [website](https://godotengine.org) | ⭐ 121k | 2D and 3D game engine | Unity, Unreal Engine |
-| [Home Assistant](https://github.com/home-assistant/core) · [website](https://www.home-assistant.io/) | ⭐ 92k | Open source home automation | Automation, Home |
+| [Home Assistant](https://github.com/home-assistant/core) · [website](https://www.home-assistant.io/) | ⭐ 93k | Open source home automation | Automation, Home |
 | [Reactive Resume](https://github.com/reactive-resume/reactive-resume) · [website](https://rxresu.me/) | ⭐ 46k | Free resume builder with real-time preview | Canva Resume, Resume.io |
 | [Frigate](https://github.com/blakeblackshear/frigate) · [website](https://frigate.video) | ⭐ 38k | NVR with real-time object detection for IP cameras | Ring, Nest Aware |
 | [Lichess](https://github.com/lichess-org/lila) · [website](https://lichess.org) | ⭐ 19k | Free online chess server | Chess.com |
 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) · [website](https://libretranslate.com) | ⭐ 18k | Self-hosted machine translation API | Google Translate, DeepL |
 | [Mealie](https://github.com/mealie-recipes/mealie) · [website](https://docs.mealie.io) | ⭐ 14k | Recipe manager and meal planner | Paprika |
-| [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) · [website](https://docs.tandoor.dev) | ⭐ 8.7k | Recipe manager, meal planner and shopping list | Paprika |
+| [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) · [website](https://docs.tandoor.dev) | ⭐ 8.8k | Recipe manager, meal planner and shopping list | Paprika |
 | [wger](https://github.com/wger-project/wger) · [website](https://wger.de) | ⭐ 7.3k | Workout, nutrition and weight tracker | MyFitnessPal |
 | [Weblate](https://github.com/WeblateOrg/weblate) · [website](https://weblate.org/) | ⭐ 6.2k | Web-based localization tool | Crowdin, Lokalise |
 | [Tolgee](https://github.com/tolgee/tolgee-platform) · [website](https://tolgee.io) | ⭐ 4.2k | Localization platform for developers and translators | Lokalise, Crowdin |
