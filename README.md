@@ -2,7 +2,7 @@
 
 # Awesome Open Source Alternatives
 
-A curated list of 396 open source alternatives to proprietary software, each with at least 1,000 GitHub stars.
+A curated list of 397 open source alternatives to proprietary software, each with at least 1,000 GitHub stars.
 Browse it with search and categories at [indiegoodies.com/awesome-open-source-alternatives](https://indiegoodies.com/awesome-open-source-alternatives).
 
 ![](images/banner.png)
@@ -13,7 +13,7 @@ Know a great alternative that is missing? [Add it with a pull request](CONTRIBUT
 
 - [Backend & Infrastructure](#backend--infrastructure) (42)
 - [Developer Tools](#developer-tools) (40)
-- [AI & LLMs](#ai--llms) (27)
+- [AI & LLMs](#ai--llms) (28)
 - [Search & Data](#search--data) (15)
 - [Analytics & Monitoring](#analytics--monitoring) (34)
 - [Communication](#communication) (41)
@@ -157,6 +157,7 @@ Chat interfaces, local models and AI platforms.
 | [Weaviate](https://github.com/weaviate/weaviate) · [website](https://weaviate.io/developers/weaviate/) | ⭐ 17k | Vector database for search and RAG | Pinecone |
 | [doccano](https://github.com/doccano/doccano) | ⭐ 11k | Text annotation tool for machine learning | Labelbox |
 | [ClearML](https://github.com/clearml/clearml) · [website](https://clear.ml/docs) | ⭐ 7k | MLOps suite for experiment tracking and automation | Weights & Biases |
+| [Orkas](https://github.com/Orkas-AI/Orkas) · [website](https://orkas.ai/?source=gh_osalternatives) |  | Local-first desktop AI workspace for research and deliverables with specialist agents | Claude Cowork |
 
 ## Search & Data
 
