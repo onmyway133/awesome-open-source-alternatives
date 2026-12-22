@@ -1,0 +1,10 @@
+{
+  "name": "Orkas",
+  "repo": "Orkas-AI/Orkas",
+  "description": "Local-first desktop AI workspace for research and deliverables with specialist agents",
+  "category": "ai",
+  "alternativeTo": [
+    "Claude Cowork"
+  ],
+  "homepage": "https://orkas.ai/?source=gh_osalternatives"
+}
