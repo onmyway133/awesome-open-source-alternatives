@@ -429,6 +429,7 @@ Design, whiteboards and diagramming.
 | [KiCad](https://github.com/KiCad/kicad-source-mirror) · [website](https://gitlab.com/kicad/code/kicad) | ⭐ 3.4k | Electronics design suite for schematics and PCBs | Altium Designer, Eagle |
 | [Silex](https://github.com/silexlabs/Silex) · [website](https://www.silex.me) | ⭐ 3.1k | Visual website builder for static sites | Webflow |
 | [Quant-UX](https://github.com/KlausSchaefers/quant-ux) | ⭐ 2.8k | Prototype, test and learn from user tests | Maze, InVision |
+- [SVG Diagram](https://github.com/tonyzedginidze/svgdiagram) - Open-source alternative to Napkin with 1,073 editable SVG diagram templates in 15 languages, free browser editor (no sign-in), local CLI, stdio MCP server and JS SDK.
 
 ## Security & Privacy
 
