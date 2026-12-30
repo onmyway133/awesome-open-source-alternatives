@@ -269,6 +269,7 @@ Chat, video calls, email and collaboration.
 | [SOGo](https://github.com/Alinto/sogo) · [website](http://sogo.nu/) | ⭐ 2.2k | Groupware with calendar and contacts | Google Calendar, Microsoft Exchange |
 | [OpenVidu](https://github.com/OpenVidu/openvidu) · [website](https://openvidu.io) | ⭐ 2.2k | Self-hosted realtime video and audio for your apps | Twilio Video, Vonage Video |
 | [Element Call](https://github.com/element-hq/element-call) · [website](https://call.element.io) | ⭐ 1k | Group video calls powered by Matrix | Zoom, Google Meet |
+| [Alook](https://github.com/alookai/alook) · [website](https://alook.ai/discord-alternative) | ⭐ 1.7k | Open-source (Apache-2.0) Slack & Discord alternative with multiplayer AI team chat for teams, clients & local coding agents | Apache-2.0 |
 
 ## Productivity & Notes
 
